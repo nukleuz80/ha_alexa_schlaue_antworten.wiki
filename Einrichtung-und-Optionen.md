@@ -24,7 +24,7 @@ Alle Einstellungen findest du unter **Einstellungen → Geräte & Dienste → Sc
 | **Nachfragetext** | Text der Nachfrage | „Möchtest du eine ausführlichere Erklärung? Ja oder Nein?“ |
 | **Abschiedstext** | bei „Nein“ | „Alles klar.“ |
 | **Bestätigung bei Automatisierungs-Freigabe** | bei „Ja“ auf eine [proaktive Frage](Dienste-und-Automationen) | „Wird erledigt.“ |
-| **Ziel für Smartphone-Push** | `notify.notify` oder `notify.mobile_app_…`. Für Knöpfe in Claude-Rückfragen muss es die Companion-App sein. | `notify.notify` |
+| **Ziel für Smartphone-Push** | Auswahlliste der vorhandenen Benachrichtigungsdienste, Handys (`notify.mobile_app_…`) zuerst. Ein vertippter Dienst wird vor dem Speichern gemeldet. Gibt es das Ziel nicht, geht die Antwort an das einzige Handy mit Companion-App (seit v1.5.3). Für Knöpfe in Claude-Rückfragen muss es die Companion-App sein. | das einzige Handy, sonst `notify.notify` |
 | **Sprachbestätigung beim Senden aufs Handy** | | „Ich habe dir die Antwort aufs Handy geschickt.“ |
 | **Ansage bei zu langer Antwort** | | „Das dauert gerade zu lange, ich schicke dir die Antwort aufs Handy.“ |
 | **Wiederholungsansage** | beim ersten unverständlichen Satz | „Das habe ich leider nicht verstanden. Bitte wiederhole deine Frage.“ |

@@ -4,6 +4,7 @@ Alle Versionen mit Datum und Highlights. Release-Notes: [GitHub Releases](https:
 
 | Version | Datum | Highlights |
 | :--- | :--- | :--- |
+| **v1.5.3** | 19.11.2026 | **Fix:** Push ans Handy scheiterte, wenn das Ziel `notify.notify` war und es diesen Dienst nicht gibt (z. B. ohne Benachrichtigungsgruppe). Jetzt geht die Antwort in dem Fall an das einzige Handy mit Companion-App, und Alexa bestätigt nur noch, was wirklich gesendet wurde. In den *Einstellungen* ist das Ziel eine Auswahlliste der vorhandenen Dienste (Handys zuerst); ein vertippter Dienst wird vor dem Speichern gemeldet. Neue Installationen starten direkt mit dem Handy. |
 | **v1.5.2** | 19.11.2026 | **Fix:** „Translation error: INVALID_TAG“ im Punkt *Eigener Alexa-Skill* – der Kopier-Link steckt jetzt im Platzhalter statt im Übersetzungstext; ein Test verhindert HTML-Tags in Übersetzungen. Doku überarbeitet (Vergleich der Sprachwege, Tipp „falscher Echo“). |
 | **v1.5.1** | 19.11.2026 | Kopier-Link öffnet sich in einem neuen Tab (vorher sprang die App zur Startseite); die Einstellungen bleiben offen. Knopf „Fertig – Tab schließen“. |
 | **v1.5.0** | 19.11.2026 | **Kopier-Knöpfe:** Im Punkt *🎙️ Eigener Alexa-Skill* öffnet ein Link (signiert, 30 Minuten gültig) eine Seite mit Sprachmodell und Skill-Code und je einem 📋-Knopf – kein Markieren mehr. **Fix zu v1.4.0:** Der Freitext-Slot heißt jetzt `freitext` (Alexa: „Slot cannot reference more than one slot type“). **Skill-Code und Sprachmodell beide neu einfügen.** |
