@@ -52,6 +52,8 @@ Alexa hört bei der ersten kurzen Pause auf zuzuhören. Sag deshalb nur:
 
 Alexa fragt *„Was soll ich Claude sagen?“*, und dein **ganzer nächster Satz** geht an Claude – ohne dass du „Claude“ noch einmal sagen musst. Auch „Ja“ oder „Nein“ als Antwort auf eine Rückfrage gehen so. Wird der Satz zweimal nicht verstanden, endet das Gespräch, ohne etwas zu schicken.
 
+Ordnet Alexa einen ganzen Satz wie „Cloud soll nachsehen, welche Türen offen sind“ nicht dem Claude-Befehl zu, sondern dem Auffang-Befehl für Fragen, erkennt Schlaue Antworten das seit v1.5.4 am Anfang des Satzes (in allen Schreibweisen, die Alexa für „Claude“ verwendet) und schickt den Auftrag trotzdem an Claude statt an die KI-Antwort.
+
 ## Sitzungen
 
 - Die Hauptsitzung heißt `alexa`.
