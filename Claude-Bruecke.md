@@ -70,6 +70,10 @@ Braucht Claude eine Entscheidung, endet die Antwort mit einer Zeile wie `Optione
 
 Voraussetzung: Das Push-Ziel ist die Companion-App (`notify.mobile_app_…` oder eine Gruppe daraus), nicht `notify.notify`.
 
+## Chat aus Home Assistant
+
+Seit v1.5.5 bedient die Brücke auch das Chat-Panel der Integration *Agent Code Sessions* („AI Sessions“). Nachrichten von dort kommen mit dem Präfix `[HA-Chat]` an, laufen in eigenen Chat-Sitzungen (max. 3, kein Leerlauf-Ende) und die komplette Antwort erscheint im Panel. Adresse und Token übernimmt die Integration aus Schlaue Antworten. Die Sitzungen sind wie alle anderen per Remote Control auch in claude.ai/code sichtbar.
+
 ## Sicherheit
 
 - Der Schalter **„Claude-Brücke“** schaltet die Weitergabe jederzeit ab.
