@@ -4,6 +4,7 @@ Alle Versionen mit Datum und Highlights. Release-Notes: [GitHub Releases](https:
 
 | Version | Datum | Highlights |
 | :--- | :--- | :--- |
+| **v1.5.9** | 22.11.2026 | **Claude-Brücke, HA-Chat:** Auch die Zwischenantworten, die Claude zwischen Werkzeugaufrufen schreibt, kommen jetzt im HA-Chat an, nicht nur der letzte Textblock. Alexa liest weiterhin nur die Schlussantwort vor. |
 | **v1.5.8** | 22.11.2026 | **Claude-Brücke:** Sitzungsnamen unter `app` jetzt genau wie in der Claude-App: zuerst der mit `/rename` vergebene Name, sonst der Remote-Control-Name (z. B. `alexa`, `ha-chat`), sonst der Ordnername. Neu installieren: `tools/claude_bridge/install.sh <HA-IP>`. |
 | **v1.5.7** | 22.11.2026 | **Claude-Brücke:** `GET /sessions` meldet zusätzlich unter `app` alle laufenden Claude-Code-Sitzungen dieses Rechners, die mit der Claude-App verbunden sind (Remote Control), mit dem Titel aus der App und dem Link dorthin. Damit zeigt *Agent Code Sessions* (ab v1.7.2) genau diese Sitzungen. Neu installieren: `tools/claude_bridge/install.sh <HA-IP>`. |
 | **v1.5.6** | 22.11.2026 | **Claude-Brücke:** Eine frisch gestartete Sitzung wird nicht mehr sofort wieder vergessen, wenn Home Assistant direkt nach dem Start die Sitzungsliste abfragt (90 s Schonfrist, bis die tmux-Sitzung läuft). Vorher landete die erste Chat-Nachricht dadurch in einem zweiten Startversuch und kam nie an. Neu installieren: `tools/claude_bridge/install.sh <HA-IP>`. |
