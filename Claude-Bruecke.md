@@ -74,6 +74,23 @@ Voraussetzung: Das Push-Ziel ist die Companion-App (`notify.mobile_app_…` oder
 
 Seit v1.5.5 bedient die Brücke auch das Chat-Panel der Integration *Agent Code Sessions* („AI Sessions“). Nachrichten von dort kommen mit dem Präfix `[HA-Chat]` an, laufen in eigenen Chat-Sitzungen (max. 3, kein Leerlauf-Ende) und die komplette Antwort erscheint im Panel. Adresse und Token übernimmt die Integration aus Schlaue Antworten. Die Sitzungen sind wie alle anderen per Remote Control auch in claude.ai/code sichtbar.
 
+## Feste Agenten (ab v1.5.12)
+
+Neben „alexa“ kann die Brücke dauerhaft weitere Claude-Sessions für feste Aufgaben betreiben, z. B. eine pro Projekt und eine nur zum Auswerten von Logs. Sie stehen in `~/claude-alexa/agents.json`:
+
+```json
+{"agents": [
+  {"name": "brainstorm", "title": "Brainstorm"},
+  {"name": "analyse", "title": "Analyse & Fragen", "model": "sonnet", "settings": "settings_readonly.json"}
+]}
+```
+
+- Jeder Agent läuft als systemd-User-Dienst `claude-agent@<name>` in eigenem tmux (`tmux -L agent-<name> attach -t <name>`), startet nach Absturz neu und setzt dieselbe Unterhaltung fort (ID in `~/claude-alexa/state/agents/<name>.id`).
+- Die Rolle steht in `~/claude-alexa/agents/<name>.md`, gemeinsame Regeln in `agents/_common.md`; beides wird an den System-Prompt angehängt.
+- `model` (optional) wählt das Modell, `settings` (optional) eine eigene Einstellungsdatei, z. B. `settings_readonly.json`, die Bearbeiten und Schreiben sperrt.
+- Die Brücke meldet die Agenten unter `fixed` und als chatbare Sessions an Home Assistant. Sie zählen nicht zur Grenze von 3 Chat-Sessions, werden nie wegen Leerlauf beendet und lassen sich nicht per `/end` beenden.
+- Neuen Agenten anlegen: Eintrag in `agents.json`, Rollendatei anlegen, dann `systemctl --user enable --now claude-agent@<name>`.
+
 ## Sicherheit
 
 - Der Schalter **„Claude-Brücke“** schaltet die Weitergabe jederzeit ab.

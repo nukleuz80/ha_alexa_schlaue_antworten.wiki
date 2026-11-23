@@ -27,7 +27,7 @@ So klingt es:
 
 ## Seiten in diesem Wiki
 
-- [Installation](Installation): Marketplace (früher HACS) oder manuell, Voraussetzungen
+- [Installation](Installation): HACS oder manuell, Voraussetzungen
 - [Einrichtung & Optionen](Einrichtung-und-Optionen): alle Menüpunkte und Einstellungen
 - [Sprachbefehle](Sprachbefehle): alle Sätze für Direktabfrage, Dialog, eigenen Skill und Claude
 - [Eigener Alexa-Skill](Eigener-Alexa-Skill): Skill „Schlaufuchs“ anlegen, Echos zuordnen

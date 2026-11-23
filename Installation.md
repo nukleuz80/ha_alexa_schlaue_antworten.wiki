@@ -6,22 +6,20 @@
 | :--- | :--- | :--- |
 | Home Assistant 2024.1 oder neuer | Grundlage | ja |
 | Mindestens ein KI-Agent (Conversation Agent) | beantwortet die Fragen, z. B. Google Generative AI, OpenRouter, OpenAI, Anthropic, Ollama | ja |
-| [Alexa Media Player](https://github.com/alandtse/alexa_media_player) (Marketplace/HACS) | Sprachausgabe und Echo-Erkennung für die Community-Wege | für Direktabfrage und Dialog |
+| [Alexa Media Player](https://github.com/alandtse/alexa_media_player) (HACS) | Sprachausgabe und Echo-Erkennung für die Community-Wege | für Direktabfrage und Dialog |
 | Actionable-Notifications-Skill `amzn1.ask.skill.77bf0c24-791b-4993-9aaa-236298a83d40` | offenes Mikrofon im Dialog | für den Dialog |
 | Öffentliche HTTPS-Adresse (z. B. Nabu Casa) und ein Amazon-Entwicklerkonto | eigener Skill „Schlaufuchs“ | nur für den [eigenen Skill](Eigener-Alexa-Skill) |
 
 Tipps zur Wahl des KI-Agenten stehen im [KI-Modelle & Speed-Guide](KI-Modelle). Für den Einstieg reichen Google Gemini 2.5 Flash (kostenlos, sehr schnell) oder ein kostenloses Modell über OpenRouter.
 
-## Variante A: Marketplace (empfohlen)
+## Variante A: HACS (empfohlen)
 
-Ab Home Assistant 2026.11 ist HACS als **Marketplace** eingebaut. Unter älteren Versionen gelten die Schritte genauso in HACS.
-
-1. Im Marketplace oben rechts auf **⋮ → Benutzerdefinierte Repositories** gehen.
+1. In HACS oben rechts auf **⋮ → Benutzerdefinierte Repositories** gehen.
 2. Adresse `https://github.com/nukleuz80/ha_alexa_schlaue_antworten` eintragen, Typ **Integration**, hinzufügen.
 3. **Schlaue Antworten** suchen und herunterladen.
 4. Home Assistant neu starten.
 
-Updates erscheinen danach im Marketplace, sobald es ein neues [Release](https://github.com/nukleuz80/ha_alexa_schlaue_antworten/releases) gibt.
+Updates erscheinen danach in HACS, sobald es ein neues [Release](https://github.com/nukleuz80/ha_alexa_schlaue_antworten/releases) gibt.
 
 ## Variante B: Manuell
 
