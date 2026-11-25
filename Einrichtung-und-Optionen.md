@@ -18,7 +18,7 @@ Alle Einstellungen findest du unter **Einstellungen → Geräte & Dienste → Sc
 | **Direktabfrage aktivieren** | Fragen in einem Satz („Alexa, schlaue Frage: …“) | an |
 | **Signalwörter für Direktabfrage** | kommagetrennt | `schlaue frage, frage ki, ki frage, ki, schlaue antworten` |
 | **Dialog-Log aktivieren** | protokolliert die letzten Dialoge | an |
-| **Smart-Home-Kontext** | übergibt Wetter, Uhrzeit, Raum und Anwesenheit an die KI | an |
+| **Smart-Home-Kontext** | übergibt Uhrzeit und Raum an die KI, Wetter und Anwesenheit nur, wenn die Frage sie braucht (Vertiefungen: alles) | an |
 | **Haus-Wiki & Familien-Fakten** | eigenes Wissen für die KI, z. B. Müllabfuhr-Tage, Gäste-WLAN, Haustiernamen | leer |
 | **Nachfrage für Vertiefung** | fragt nach der Kurzantwort, ob du mehr wissen willst | an |
 | **Nachfragetext** | Text der Nachfrage | „Möchtest du eine ausführlichere Erklärung? Ja oder Nein?“ |
