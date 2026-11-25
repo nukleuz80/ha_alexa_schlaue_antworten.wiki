@@ -17,11 +17,13 @@ Mit einem eigenen Alexa-hosted Skill ruft Alexa Home Assistant direkt über eine
 6. **Test:** auf *Development* stellen.
 7. Testen: „Alexa, frag Schlaufuchs, wie weit ist der Mond?“ Der erste Aufruf koppelt den Skill. Danach weist Home Assistant alle anderen Skills ab.
 
+> ⏳ **„Moment.“ bei langsamen Antworten (ab v1.5.15):** Braucht Home Assistant länger als 1 s, sagt der Echo sofort „Moment.“ und liefert die Antwort danach. Text und Wartezeit stehen oben im Skill-Code (`PROGRESS_TEXT`, `PROGRESS_AFTER_SECONDS`); ein leerer Text schaltet das aus.
+
 > ⚠️ Der Skill-Code enthält deine geheime Adresse. Gib ihn nicht weiter. Wenn er doch in falsche Hände gerät: *Kopplung zurücksetzen* erzeugt eine neue Adresse, danach den Skill-Code neu einfügen.
 
 ## Nach einem Update
 
-In den Release-Notes steht, ob das **Sprachmodell** neu eingefügt und gebaut werden muss. Der Skill-Code ist bewusst schlank und reicht alles an Home Assistant weiter. Er muss nur selten erneuert werden (zuletzt in v1.5.0 für den Freitext-Slot) – auch das steht dann in den Release-Notes.
+In den Release-Notes steht, ob das **Sprachmodell** neu eingefügt und gebaut werden muss. Der Skill-Code ist bewusst schlank und reicht alles an Home Assistant weiter. Er muss nur selten erneuert werden (zuletzt in v1.5.15 für den Zwischensatz „Moment.“) – auch das steht dann in den Release-Notes.
 
 ## Echos zuordnen
 
