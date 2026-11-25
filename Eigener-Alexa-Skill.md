@@ -19,11 +19,13 @@ Mit einem eigenen Alexa-hosted Skill ruft Alexa Home Assistant direkt über eine
 
 > ⏳ **„Moment.“ bei langsamen Antworten (ab v1.5.15):** Braucht Home Assistant länger als 1 s, sagt der Echo sofort „Moment.“ und liefert die Antwort danach. Text und Wartezeit stehen oben im Skill-Code (`PROGRESS_TEXT`, `PROGRESS_AFTER_SECONDS`); ein leerer Text schaltet das aus.
 
+> 🖼️ **Antwortkarte auf dem Echo Show (ab v1.5.16):** Damit die Antwort auch als Text auf dem Bildschirm erscheint, in der Alexa-Konsole unter *Build → Interfaces* den Schalter **Alexa Presentation Language** einschalten und *Build Skill* drücken. Ohne den Schalter funktioniert alles wie bisher, nur ohne Karte.
+
 > ⚠️ Der Skill-Code enthält deine geheime Adresse. Gib ihn nicht weiter. Wenn er doch in falsche Hände gerät: *Kopplung zurücksetzen* erzeugt eine neue Adresse, danach den Skill-Code neu einfügen.
 
 ## Nach einem Update
 
-In den Release-Notes steht, ob das **Sprachmodell** neu eingefügt und gebaut werden muss. Der Skill-Code ist bewusst schlank und reicht alles an Home Assistant weiter. Er muss nur selten erneuert werden (zuletzt in v1.5.15 für den Zwischensatz „Moment.“) – auch das steht dann in den Release-Notes.
+In den Release-Notes steht, ob das **Sprachmodell** neu eingefügt und gebaut werden muss. Der Skill-Code ist bewusst schlank und reicht alles an Home Assistant weiter. Er muss nur selten erneuert werden (zuletzt in v1.5.16 für „Moment.“ und die Antwortkarte) – auch das steht dann in den Release-Notes.
 
 ## Echos zuordnen
 
