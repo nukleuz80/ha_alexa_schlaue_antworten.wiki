@@ -91,6 +91,18 @@ Neben „alexa“ kann die Brücke dauerhaft weitere Claude-Sessions für feste 
 - Die Brücke meldet die Agenten unter `fixed` und als chatbare Sessions an Home Assistant. Sie zählen nicht zur Grenze von 3 Chat-Sessions, werden nie wegen Leerlauf beendet und lassen sich nicht per `/end` beenden.
 - Neuen Agenten anlegen: Eintrag in `agents.json`, Rollendatei anlegen, dann `systemctl --user enable --now claude-agent@<name>`.
 
+## Freigaben per Handy (ab v1.5.13)
+
+Würde Claude Code in einer Brücken-Session nachfragen, ob es etwas tun darf, geht die Frage zuerst ans Handy:
+
+1. Der Hook `permission_hook.py` (eingetragen in `settings.json` und `settings_readonly.json` unter `PermissionRequest`) meldet die Anfrage an die Brücke (`POST /approval`).
+2. Die Brücke führt sie unter `approvals` in `GET /sessions`. Die Integration **AI Sessions** (ab v1.19.0) schickt daraus einen Push „🔐 <Session> möchte <Werkzeug> ausführen“ mit **Erlauben** (nur entsperrt) und **Ablehnen**; im Panel erscheint dasselbe als Banner.
+3. Die Antwort geht über `POST /approval/decide` zurück an den Hook, und Claude macht weiter oder bekommt die Ablehnung als Begründung. Ist die Anfrage beantwortet, verschwindet die Mitteilung vom Handy.
+
+- Ohne Antwort in 120 s (`CLAUDE_ALEXA_APPROVAL_WAIT`) oder wenn die Brücke nicht erreichbar ist, erscheint wie bisher die normale Rückfrage in Terminal bzw. Claude-App.
+- Der Hook wirkt erst, wenn eine Session neu gestartet wurde: `systemctl --user restart claude-alexa-session claude-agent@<name>`.
+- Im Auto-Modus entscheidet die automatische Prüfung die meisten Werkzeugaufrufe selbst; ans Handy kommt nur, was Claude Code wirklich nachfragen würde.
+
 ## Sicherheit
 
 - Der Schalter **„Claude-Brücke“** schaltet die Weitergabe jederzeit ab.
