@@ -18,7 +18,7 @@ Alle Einstellungen findest du unter **Einstellungen → Geräte & Dienste → Sc
 | **Direktabfrage aktivieren** | Fragen in einem Satz („Alexa, schlaue Frage: …“) | an |
 | **Signalwörter für Direktabfrage** | kommagetrennt | `schlaue frage, frage ki, ki frage, ki, schlaue antworten` |
 | **Dialog-Log aktivieren** | protokolliert die letzten Dialoge | an |
-| **Agent für aktuelle Fragen** | Fragen mit Zeitbezug (heute, gestern, Ergebnis, Nachrichten, Öffnungszeiten …) gehen zuerst an diesen Agenten mit Websuche; der primäre Agent springt ein. Tipp: unter Google Generative AI einen neuen Gesprächsagenten anlegen, „Empfohlene Einstellungen“ aus, Modell Gemini 2.5 Flash, keine KI-Werkzeuge, „Google-Suche“ an. | leer (aus) |
+| **Agent für aktuelle Fragen** | Fragen mit Zeitbezug (heute, gestern, Ergebnis, Nachrichten, Öffnungszeiten …) gehen zuerst an diesen Agenten mit Websuche; der primäre Agent springt ein. Die Wörter zählen nur als eigenes Wort (seit v1.5.18): *„Ergebnisse“*, *„Bundestagswahl“* oder *„Dollarkurs“* ja, *„Auswahlaxiom“*, *„Morgenstern“* oder *„gerade Zahl“* nicht. Tipp: unter Google Generative AI einen neuen Gesprächsagenten anlegen, „Empfohlene Einstellungen“ aus, Modell Gemini 2.5 Flash, keine KI-Werkzeuge, „Google-Suche“ an. | leer (aus) |
 | **Smart-Home-Kontext** | übergibt Uhrzeit und Raum an die KI, Wetter und Anwesenheit nur, wenn die Frage sie braucht (Vertiefungen: alles) | an |
 | **Haus-Wiki & Familien-Fakten** | eigenes Wissen für die KI, z. B. Müllabfuhr-Tage, Gäste-WLAN, Haustiernamen | leer |
 | **Nachfrage für Vertiefung** | fragt nach der Kurzantwort, ob du mehr wissen willst | an |
