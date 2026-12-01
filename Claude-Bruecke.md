@@ -85,7 +85,7 @@ Neben „alexa“ kann die Brücke dauerhaft weitere Claude-Sessions für feste 
 ]}
 ```
 
-- Jeder Agent läuft als systemd-User-Dienst `claude-agent@<name>` in eigenem tmux (`tmux -L agent-<name> attach -t <name>`), startet nach Absturz neu und setzt dieselbe Unterhaltung fort (ID in `~/claude-alexa/state/agents/<name>.id`).
+- Jeder Agent läuft als systemd-User-Dienst `claude-agent@<name>` in eigenem tmux (`tmux -L agent-<name> attach -t <name>`), startet nach Absturz neu und setzt dieselbe Unterhaltung fort (ID in `~/claude-alexa/state/agents/<name>.id`) Ab v1.5.22 folgt diese Datei automatisch der laufenden Session, auch nach `/clear`; die Brücke erkennt den Agenten an seinem Remote-Control-Namen.
 - Die Rolle steht in `~/claude-alexa/agents/<name>.md`, gemeinsame Regeln in `agents/_common.md`; beides wird an den System-Prompt angehängt.
 - `model` (optional) wählt das Modell, `settings` (optional) eine eigene Einstellungsdatei, z. B. `settings_readonly.json`, die Bearbeiten und Schreiben sperrt.
 - Die Brücke meldet die Agenten unter `fixed` und als chatbare Sessions an Home Assistant. Sie zählen nicht zur Grenze von 3 Chat-Sessions, werden nie wegen Leerlauf beendet und lassen sich nicht per `/end` beenden.
