@@ -15,6 +15,7 @@
 | Falscher Raum in Antworten | Echo unter *🔊 Echo-Zuordnung* korrigieren oder am Echo sagen: „Alexa, sag Schlaufuchs, du stehst in …“. |
 | Alexa schneidet mich bei Redepausen ab | Wann ein Satz endet, entscheidet Amazon, nicht der Skill. Mit *Dialog offen halten* kannst du direkt weitersprechen. |
 | Alexa antwortet bei der Direktabfrage selbst („Dazu weiß ich nichts“) | Bekannte Schwäche des Community-Wegs. Der eigene Skill vermeidet das. |
+| Aktuelle Fragen dauern länger oder kommen ohne Websuche, im Log steht *„Agent … answered with an error“* mit *RESOURCE_EXHAUSTED* oder *429* | Das Kontingent des Google-Agenten (meist der Such-Agent) ist aufgebraucht. Seit v1.5.23 springt dann der primäre Agent ein, statt dass Alexa die Fehlermeldung vorliest. Abhilfe: warten, bis Google das Kontingent zurücksetzt (täglich um 9 Uhr deutscher Zeit), in Google AI Studio die Nutzung prüfen oder Abrechnung einschalten. |
 
 Für die Fehlersuche: *📜 Dialog-Log* in den Optionen, die Attribute des Statistik-Sensors und das Home-Assistant-Log (`custom_components.schlaue_antworten`).
 
