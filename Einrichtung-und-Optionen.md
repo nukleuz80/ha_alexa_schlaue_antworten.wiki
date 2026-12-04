@@ -9,7 +9,7 @@ Alle Einstellungen findest du unter **Einstellungen → Geräte & Dienste → Sc
 | **Sprachweg** | *Community* (Actionable-Notifications-Skill), *Eigener Skill* (Schlaufuchs) oder *Beide* | Community |
 | **Primärer KI-Agent** | Hauptmodell für alle Antworten | – |
 | **Ausweich-Agent** | springt bei Fehlern (z. B. 503) oder zu langsamer Antwort ein | – |
-| **Zeitlimit für den primären Agenten** | Nach dieser Zeit startet der Ausweich-Agent parallel, die erste gültige Antwort gewinnt. 0 = nur bei Fehler. | 2,5 s |
+| **Zeitlimit für den primären Agenten** | Nach dieser Zeit startet der Ausweich-Agent parallel, die erste gültige Antwort gewinnt. Bei aktuellen Fragen gilt es auch für den primären Agenten, der nach dem Such-Agenten startet: Danach kommt der Ausweich-Agent dazu, bei 0 spätestens nach 4,5 s (seit v1.5.24). 0 = nur bei Fehler. | 2,5 s |
 | **Zeitbudget bis zur Antwort** | Hat bis dahin kein Agent geantwortet, sagt Alexa den Text für zu langsame Antworten und die Antwort kommt per Push aufs Handy. 0 = kein Budget. Amazon wartet beim eigenen Skill nur etwa 8 s, mehr als 7 s sind deshalb nicht sinnvoll. | 6 s |
 | **Standard-Echo** | wird genutzt, wenn der aktive Echo nicht erkannt wird | – |
 | **Begrüßungsansage** | Start des Dialogs | „Schlaue Antworten: Was möchtest du wissen?“ |
