@@ -108,3 +108,8 @@ Diese Modelle besitzen die absolut höchste Denk- und Programmierleistung, haben
 
 [← Zurück zur Hauptdokumentation](../README.md)
 
+
+
+## Sprach-Satelliten mit Gemini Live (ab v1.6.0)
+
+Für Assist-Satelliten mit einem Live-Sprachmodell (z. B. LibreEcho mit Pipeline „Gemini Live“) gibt es die LLM-API **„Schlaue Antworten“**. Sie bringt zwei Werkzeuge mit: `schlaue_antworten_frage` (Wissens- und aktuelle Fragen über die Agenten-Kette inkl. Websuche) und `schlaue_antworten_claude` (Aufgabe an einen Claude-Agenten, Antwort aufs Handy). Aktivieren: Gemini-Live-Eintrag → Optionen → LLM-APIs → „Schlaue Antworten“ zusätzlich zu den bisherigen wählen.
